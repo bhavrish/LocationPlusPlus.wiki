@@ -1,0 +1,1 @@
+Welcome to the LocationPlusPlus wiki! This Python webpage is integrated with markup languages to create site in which the user inputs his/ her location, and a variety of local restaurants, libraries, transportation services, etc. in the user's area will be returned.
